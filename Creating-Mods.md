@@ -40,7 +40,7 @@ Sample B:
 This would change byte 0x29B2 to 0x01 regardless of what the original value was.
 
 ##File Replacement
-See the included "File Replacement Sample" mod.
+See the included "Island Grass" mod.
 
 When a mod has a _data subfolder, it will mirror whatever is in that folder into the game's real _data folder.
 
